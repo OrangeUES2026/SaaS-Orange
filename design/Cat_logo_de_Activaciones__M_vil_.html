@@ -1,0 +1,196 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Activaciones Móvil — Orange Marketing</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a943532a428759f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF7A00',
+        'on-primary': '#140B00',
+        'primary-container': '#3A1C00',
+        'on-primary-container': '#FFB68B',
+        'secondary': '#E4E4E7',
+        'on-secondary': '#111113',
+        'secondary-container': '#27272C',
+        'on-secondary-container': '#F4F4F5',
+        'surface': '#111113',
+        'surface-dim': '#0B0B0D',
+        'surface-container-lowest': '#0D0D0F',
+        'surface-container-low': '#18181B',
+        'surface-container': '#1F1F23',
+        'surface-container-high': '#27272C',
+        'surface-container-highest': '#323238',
+        'on-surface': '#F4F4F5',
+        'on-surface-variant': '#A1A1AA',
+        'outline': '#52525B',
+        'outline-variant': '#2E2E34',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#1C1000',
+        'error': '#EF4444',
+        'on-error': '#1C1C1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'view-switch': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'view-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'view-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+
+  <!-- Two-Cell Mobile Hairline Top Bar -->
+  <header class="w-full border-b border-outline-variant bg-surface-container-lowest sticky top-0 z-30">
+    <div class="grid grid-cols-12 items-stretch min-h-14">
+      <a href="../landing-saas/LandingSaaS.html" class="col-span-7 flex items-center gap-gutter-sm px-gutter-md border-r border-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4irVo96WabQzBu-h4a01zo4EdthapgJ8s6-KmHYLQBMHL-HcCOcdfXoe-Om0QFaRrYqQDaWqSwahe5gSYh99XsL_OgU1QgngaGMKJjDYnhQx31DdTQI9EFhnX0mKaHDO7REMVaiNNXwCVDa8hcrfX2Wu6Avk7reK9osnYUk3rHbO4AwiB5ph9p6sFqbvyX2HvA1QkdZ4oRFluSSd3Xrj-Ldk1YyTEh4X8TYhxf3m2v4k3kivwy9m-37j3" alt="Orange Marketing" class="h-7 w-auto object-contain rounded-sm" data-stitch-original-src="a6161e591b05794b===../../uploads/logo-final-9fbf79.jpg">
+        <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">CATÁLOGO</span>
+      </a>
+      <a href="../configurador-2d-3d-mobile/Configurador2D3DMobile.html" class="col-span-5 flex items-center justify-center gap-gutter-xs px-gutter-sm bg-primary text-on-primary font-label text-label-sm uppercase">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+        <span data-design-text-token="label-sm">Plano 2D/3D</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 flex flex-col gap-gutter-md p-gutter-md">
+    <section class="flex flex-col gap-gutter-xs border-b border-outline-variant pb-gutter-md">
+      <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">MÓDULOS VERIFICADOS</span>
+      <h1 class="font-headline text-headline-lg-mobile text-on-surface uppercase" data-design-text-token="headline-lg-mobile">Catálogo para tu evento</h1>
+      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Elige módulos reales y añádelos a tu plano 2D/3D.</p>
+    </section>
+
+    <!-- Horizontal Filter Chips -->
+    <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+      <button type="button" data-filter="all" class="m-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase">Todas</button>
+      <button type="button" data-filter="estructura" class="m-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase">Estructuras</button>
+      <button type="button" data-filter="digital" class="m-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase">Digital</button>
+      <button type="button" data-filter="degustacion" class="m-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase">Degustación</button>
+    </div>
+
+    <!-- Single-Column Cards -->
+    <div class="flex flex-col gap-gutter-md">
+      <article data-category="estructura" class="m-card bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_Z3bboHhjsYHdOLQc9wqXZPelqs1UZ0hOw7W_6mYOzEINJZP5BEg9tYF5kyiI3s-Q477aXN3H1xMb2LR-grBlyuIi6xACPreWk-86of9d0_EKK0C9OzYVhThm57yl_T3YCRuN2yFeGFNhJQldNb7txsIGqZZwrz82vp7rIblVm1kjT-9bD8XS8lDApo5eNUH6DOtukY_6qOOOfm6r4Gb723dw8YoMUPuy89DQqzMqP0eQ4MMukrry1g" alt="Stand Isla 6x4m" class="w-full h-36 object-cover rounded-sm border border-outline-variant" data-stitch-original-src="78961e5f87473705===../../images/act_stand_isla.jpg">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Stand Isla 6×4m</h2>
+            <p class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Vértice BTL • 6.0M × 4.0M</p>
+          </div>
+          <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">$2,450</span>
+        </div>
+        <a href="../configurador-2d-3d-mobile/Configurador2D3DMobile.html" class="w-full text-center py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase">
+          <span data-design-text-token="label-md">Añadir al plano</span>
+        </a>
+      </article>
+
+      <article data-category="digital" class="m-card bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2RsAJljiryyA-Pe3ZUjJMKqS0FWQIUzN-7pcA7aMh4cBUl4b5Ky4MrGZ1JLuKAAybtxarNkhM2NG65CUyY2i7t9FV9vN1dLQ5UsbiAXbgRLN1JQadlF9O73FbDkQAwGq_SV9g2S7rjXQEiize7Wy4Y4PEj5Z0frMNdvLybOxBzNwaRoGSE2VANIIl6kegbNXius_uN_9DcMden6u5tX1YI0hxMB58Xi2g4MqnFnLiP_gm57rnYkPK9Dg0CoA" alt="Photobooth 360 grados" class="w-full h-36 object-cover rounded-sm border border-outline-variant" data-stitch-original-src="246b10e4dd603bb1===../../images/act_photobooth_360.jpg">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Photobooth 360°</h2>
+            <p class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Naranja Lab • 3.0M × 3.0M</p>
+          </div>
+          <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">$980</span>
+        </div>
+        <a href="../configurador-2d-3d-mobile/Configurador2D3DMobile.html" class="w-full text-center py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase">
+          <span data-design-text-token="label-md">Añadir al plano</span>
+        </a>
+      </article>
+
+      <article data-category="degustacion" class="m-card bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAiRCepLAVxQX6cpHincXj6wB0E7Vw-VbOIOhse1b2CvWweuEGp9uiLz7RiIaUDXI-tccBRtuwkqZ9cZ9NgQUoTJ-WdfDeU8zJwpLrKoSFf-vJbvB4AvO2vOyZ00l8jYBH5uleNoHlIF-Kn8wFD_Z2XBgXnYUws6mnktVlWAWD6l26y4GlnXYSwZm-ZUuhzq2Pdnvy-HIrMSrxn2g71eZ8WvnpLoZte0TOnFaAI9ANAFw9WINr-1ywnHAiKT9FjkQ" alt="Barra de Degustación" class="w-full h-36 object-cover rounded-sm border border-outline-variant" data-stitch-original-src="41cdca4ad133e335===../../images/act_barra_degustacion.jpg">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Barra de Degustación</h2>
+            <p class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Pulso Retail • 3.5M × 1.2M</p>
+          </div>
+          <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">$740</span>
+        </div>
+        <a href="../configurador-2d-3d-mobile/Configurador2D3DMobile.html" class="w-full text-center py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase">
+          <span data-design-text-token="label-md">Añadir al plano</span>
+        </a>
+      </article>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.m-chip');
+      const cards = document.querySelectorAll('.m-card');
+      chips.forEach((c) => {
+        c.addEventListener('click', () => {
+          const f = c.dataset.filter;
+          chips.forEach(x => x.className = 'm-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase');
+          c.className = 'm-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase';
+          cards.forEach(card => { card.hidden = !(f === 'all' || card.dataset.category === f); });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

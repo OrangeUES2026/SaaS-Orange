@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Activaciones — Orange Marketing</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a943532a428759f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF7A00',
+        'on-primary': '#140B00',
+        'primary-container': '#3A1C00',
+        'on-primary-container': '#FFB68B',
+        'secondary': '#E4E4E7',
+        'on-secondary': '#111113',
+        'secondary-container': '#27272C',
+        'on-secondary-container': '#F4F4F5',
+        'surface': '#111113',
+        'surface-dim': '#0B0B0D',
+        'surface-container-lowest': '#0D0D0F',
+        'surface-container-low': '#18181B',
+        'surface-container': '#1F1F23',
+        'surface-container-high': '#27272C',
+        'surface-container-highest': '#323238',
+        'on-surface': '#F4F4F5',
+        'on-surface-variant': '#A1A1AA',
+        'outline': '#52525B',
+        'outline-variant': '#2E2E34',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#1C1000',
+        'error': '#EF4444',
+        'on-error': '#1C1C1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'view-switch': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'view-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'view-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+
+  <!-- Multi-Cell Hairline Top Bar (Shell compartido) -->
+  <header class="w-full border-b border-outline-variant bg-surface-container-lowest sticky top-0 z-30">
+    <div class="grid grid-cols-12 items-stretch min-h-16">
+      <a href="../landing-saas/LandingSaaS.html" class="col-span-3 flex items-center gap-gutter-md px-gutter-lg border-r border-outline-variant hover:bg-surface-container-low transition-colors duration-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4irVo96WabQzBu-h4a01zo4EdthapgJ8s6-KmHYLQBMHL-HcCOcdfXoe-Om0QFaRrYqQDaWqSwahe5gSYh99XsL_OgU1QgngaGMKJjDYnhQx31DdTQI9EFhnX0mKaHDO7REMVaiNNXwCVDa8hcrfX2Wu6Avk7reK9osnYUk3rHbO4AwiB5ph9p6sFqbvyX2HvA1QkdZ4oRFluSSd3Xrj-Ldk1YyTEh4X8TYhxf3m2v4k3kivwy9m-37j3" alt="Orange Marketing" class="h-9 w-auto object-contain rounded-sm" data-stitch-original-src="a6161e591b05794b===../../uploads/logo-final-9fbf79.jpg">
+        <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider hidden xl:inline" data-design-text-token="label-sm">STUDIO 2D/3D</span>
+      </a>
+      <nav aria-label="Navegación principal" class="col-span-6 grid grid-cols-3 items-stretch">
+        <a href="CatalogoActivaciones.html" aria-current="page" class="flex items-center justify-center gap-gutter-sm px-gutter-md border-r border-outline-variant bg-primary text-on-primary font-label text-label-md uppercase">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-md">Catálogo</span>
+        </a>
+        <a href="../configurador-2d-3d/Configurador2D3D.html" class="flex items-center justify-center gap-gutter-sm px-gutter-md border-r border-outline-variant font-label text-label-md text-on-surface-variant uppercase hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+          <span data-design-text-token="label-md">Configurador 2D/3D</span>
+        </a>
+        <a href="../panel-agencia/PanelAgencia.html" class="flex items-center justify-center gap-gutter-sm px-gutter-md border-r border-outline-variant font-label text-label-md text-on-surface-variant uppercase hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload_file</span>
+          <span data-design-text-token="label-md">Panel Agencia</span>
+        </a>
+      </nav>
+      <div class="col-span-3 flex items-center justify-between px-gutter-lg gap-gutter-sm">
+        <div class="flex flex-col">
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Proyecto activo</span>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Fest Bebidas 2026</span>
+        </div>
+        <span class="px-gutter-sm py-gutter-xs bg-surface-container-high border border-outline-variant rounded-sm font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Cliente</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Compact Editorial Banner -->
+  <section class="w-full border-b border-outline-variant bg-surface-container-low">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl grid grid-cols-12 gap-gutter-lg items-center">
+      <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">BIBLIOTECA VERIFICADA DE AGENCIAS BTL</span>
+        <h1 class="font-headline text-headline-lg text-on-surface uppercase" data-design-text-token="headline-lg">Catálogo de módulos para tu evento</h1>
+        <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+          Explora activaciones reales con medidas exactas en metros, tarifa transparente y modelo 3D listo para arrastrar a tu plano.
+        </p>
+      </div>
+      <div class="col-span-12 lg:col-span-5 flex flex-wrap items-center justify-start lg:justify-end gap-gutter-md">
+        <div class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col">
+          <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">24</span>
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Módulos 3D listos</span>
+        </div>
+        <div class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col">
+          <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">6</span>
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Agencias activas</span>
+        </div>
+        <a href="../configurador-2d-3d/Configurador2D3D.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md bg-primary text-on-primary rounded font-label text-label-lg uppercase hover:opacity-90 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+          <span data-design-text-token="label-lg">Ir al configurador</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3:1 Ruled Layout: Filter Rail + Activation Grid -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-xl grid grid-cols-12 gap-gutter-xl items-start">
+
+    <!-- Left 9 Cols: Activation Cards -->
+    <section class="col-span-12 lg:col-span-9 flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+        <span id="catalog-count" class="font-label text-label-md text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-md">MOSTRANDO 6 ACTIVACIONES</span>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" data-filter="all" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase">Todas</button>
+          <button type="button" data-filter="estructura" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase hover:border-primary">Estructuras</button>
+          <button type="button" data-filter="digital" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase hover:border-primary">Digital &amp; Gamer</button>
+          <button type="button" data-filter="degustacion" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase hover:border-primary">Degustación</button>
+        </div>
+      </div>
+
+      <div id="catalog-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-lg items-stretch">
+
+        <!-- Card 1 -->
+        <article data-category="estructura" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_Z3bboHhjsYHdOLQc9wqXZPelqs1UZ0hOw7W_6mYOzEINJZP5BEg9tYF5kyiI3s-Q477aXN3H1xMb2LR-grBlyuIi6xACPreWk-86of9d0_EKK0C9OzYVhThm57yl_T3YCRuN2yFeGFNhJQldNb7txsIGqZZwrz82vp7rIblVm1kjT-9bD8XS8lDApo5eNUH6DOtukY_6qOOOfm6r4Gb723dw8YoMUPuy89DQqzMqP0eQ4MMukrry1g" alt="Stand Isla 6x4m" class="w-full h-40 object-cover rounded-sm border border-outline-variant" data-stitch-original-src="78961e5f87473705===../../images/act_stand_isla.jpg">
+            <header class="flex items-start justify-between gap-gutter-sm pt-gutter-xs">
+              <div>
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Stand Isla 6×4m</h2>
+                <p class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Vértice BTL • 6.0M × 4.0M</p>
+              </div>
+              <span class="font-label text-label-lg text-primary tabular-nums" data-design-text-token="label-lg">$2,450</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Aluminio anodizado negro, iluminación LED perimetral y bodega integrada.</p>
+          </div>
+          <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">2D + 3D</span>
+            <a href="../configurador-2d-3d/Configurador2D3D.html" class="px-gutter-md py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase hover:opacity-90 transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Añadir al plano</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-category="digital" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2RsAJljiryyA-Pe3ZUjJMKqS0FWQIUzN-7pcA7aMh4cBUl4b5Ky4MrGZ1JLuKAAybtxarNkhM2NG65CUyY2i7t9FV9vN1dLQ5UsbiAXbgRLN1JQadlF9O73FbDkQAwGq_SV9g2S7rjXQEiize7Wy4Y4PEj5Z0frMNdvLybOxBzNwaRoGSE2VANIIl6kegbNXius_uN_9DcMden6u5tX1YI0hxMB58Xi2g4MqnFnLiP_gm57rnYkPK9Dg0CoA" alt="Photobooth 360 grados" class="w-full h-40 object-cover rounded-sm border border-outline-variant" data-stitch-original-src="246b10e4dd603bb1===../../images/act_photobooth_360.jpg">
+            <header class="flex items-start justify-between gap-gutter-sm pt-gutter-xs">
+              <div>
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Photobooth 360°</h2>
+                <p class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Naranja Lab • 3.0M × 3.0M</p>
+              </div>
+              <span class="font-label text-label-lg text-primary tabular-nums" data-design-text-token="label-lg">$980</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Plataforma motorizada con brazo 4K, aro LED y descarga inmediata por QR.</p>
+          </div>
+          <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">2D + 3D</span>
+            <a href="../configurador-2d-3d/Configurador2D3D.html" class="px-gutter-md py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase hover:opacity-90 transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Añadir al plano</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-category="degustacion" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAiRCepLAVxQX6cpHincXj6wB0E7Vw-VbOIOhse1b2CvWweuEGp9uiLz7RiIaUDXI-tccBRtuwkqZ9cZ9NgQUoTJ-WdfDeU8zJwpLrKoSFf-vJbvB4AvO2vOyZ00l8jYBH5uleNoHlIF-Kn8wFD_Z2XBgXnYUws6mnktVlWAWD6l26y4GlnXYSwZm-ZUuhzq2Pdnvy-HIrMSrxn2g71eZ8WvnpLoZte0TOnFaAI9ANAFw9WINr-1ywnHAiKT9FjkQ" alt="Barra de Degustación" class="w-full h-40 object-cover rounded-sm border border-outline-variant" data-stitch-original-src="41cdca4ad133e335===../../images/act_barra_degustacion.jpg">
+            <header class="flex items-start justify-between gap-gutter-sm pt-gutter-xs">
+              <div>
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Barra de Degustación</h2>
+                <p class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Pulso Retail • 3.5M × 1.2M</p>
+              </div>
+              <span class="font-label text-label-lg text-primary tabular-nums" data-design-text-token="label-lg">$740</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Frente retroiluminado personalizable, hielera oculta y repisa de servicio.</p>
+          </div>
+          <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">2D + 3D</span>
+            <a href="../configurador-2d-3d/Configurador2D3D.html" class="px-gutter-md py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase hover:opacity-90 transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Añadir al plano</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-category="digital" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlkSTdUG8gX2_41r1-OYzFNeUGxgYDand1uHsVOEMkrC4MrWbELFMLH_aIpqrVGhJ4RmMxQ954-uizD_Ln8uNF7G5OoBI5H3Tta4ue9aDibzmzZOsUNYpzAqvhauIm-YkRMHzN1mMZ9yJkIeikUUoHdRZFikJ42VU4BBMgxdZuUNJ9uUN9fy8yBfOkRm2dfRJ2i8GJ_0x4MrxoDxZwG4xlqutuTf-5nAk0IQOoDCJRmFSgN1-GG8QL" alt="Tótem LED Interactivo" class="w-full h-40 object-cover rounded-sm border border-outline-variant" data-stitch-original-src="c69dc8af818345a1===../../images/act_totem_led.jpg">
+            <header class="flex items-start justify-between gap-gutter-sm pt-gutter-xs">
+              <div>
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Tótem LED Interactivo</h2>
+                <p class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Naranja Lab • 1.0M × 0.8M</p>
+              </div>
+              <span class="font-label text-label-lg text-primary tabular-nums" data-design-text-token="label-lg">$620</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Pantalla táctil vertical de 55 pulgadas para trivias, registro y cupones.</p>
+          </div>
+          <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">2D + 3D</span>
+            <a href="../configurador-2d-3d/Configurador2D3D.html" class="px-gutter-md py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase hover:opacity-90 transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Añadir al plano</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Card 5 -->
+        <article data-category="digital" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEolSNgeDkoX6j4T2rRZ2l8UpmI4sNkDAgzs9Pekr2i8ebbjy1WyPpYyW_3QFaLD3VuTcgVb3aSJiXk9dvBKi2luh7QU2wzK5y_l46PN1xEDQsofsHcVeh1zT_KHyOSzfkU6LnLKOhu2PFpXX4-tDvL5VwUBKBIvtROfs3WpwA84A-B-S12PbiIAThfEgls3G3lH2sPz2zcwGnbjnKT3S3b8hzmjDoQYvo3S2xU2yu3nwBx75AqCEsog" alt="Zona Gamer Neon" class="w-full h-40 object-cover rounded-sm border border-outline-variant" data-stitch-original-src="13129470670f809e===../../images/act_zona_gamer.jpg">
+            <header class="flex items-start justify-between gap-gutter-sm pt-gutter-xs">
+              <div>
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Zona Gamer Neon</h2>
+                <p class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Vértice BTL • 4.0M × 3.0M</p>
+              </div>
+              <span class="font-label text-label-lg text-primary tabular-nums" data-design-text-token="label-lg">$1,580</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Estación doble con monitores curvos, butaca pro y truss con luz lineal.</p>
+          </div>
+          <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">2D + 3D</span>
+            <a href="../configurador-2d-3d/Configurador2D3D.html" class="px-gutter-md py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase hover:opacity-90 transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Añadir al plano</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Card 6 -->
+        <article data-category="estructura" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCK-JN6XjPds21HOlKTjnzSpKBWq4IeTV_b8yuxbegf3DaP8biaM14RER5BBm74WpjjjrH9rS-xuX3UWGN4RH-1OCs7TyBkNp-GpC3_Kmzo7-P9KBjGLH49ONjpf5sOC0zdREweo4ilipxu6627AItWQDSsnk8xpleqM7PUYToGzBDrCXtNUiBpqKf1JXmp0MybX0Vq15D89LYj6B19T2FX9usxxYAeBrxy_FHaVNoDTa46i9azk-j_VmlcfDc" alt="Pabellón Festival 8x6m" class="w-full h-40 object-cover rounded-sm border border-outline-variant" data-stitch-original-src="4ab87520177161d6===../../images/hero_activacion_3d.jpg">
+            <header class="flex items-start justify-between gap-gutter-sm pt-gutter-xs">
+              <div>
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Pabellón Festival 8×6m</h2>
+                <p class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Forma Eventos • 8.0M × 6.0M</p>
+              </div>
+              <span class="font-label text-label-lg text-primary tabular-nums" data-design-text-token="label-lg">$4,200</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Estructura exterior para conciertos con techo tensado y barras de sonido.</p>
+          </div>
+          <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">2D + 3D</span>
+            <a href="../configurador-2d-3d/Configurador2D3D.html" class="px-gutter-md py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase hover:opacity-90 transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Añadir al plano</span>
+            </a>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Right 3 Cols: Filter Rail & Event Context -->
+    <aside class="col-span-12 lg:col-span-3 bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="border-b border-outline-variant pb-gutter-md">
+        <h2 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Tu evento actual</h2>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Resumen en tiempo real del configurador</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex justify-between">
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Superficie disponible</span>
+          <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">10.0m × 8.0m</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Módulos en plano</span>
+          <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">3 activos</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Cotización parcial</span>
+          <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">$4,670 USD</span>
+        </div>
+      </div>
+      <a href="../configurador-2d-3d/Configurador2D3D.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-primary text-on-primary rounded font-label text-label-lg uppercase hover:opacity-90 transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Abrir vista 2D / 3D</span>
+      </a>
+    </aside>
+
+  </main>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.catalog-item');
+      const countEl = document.getElementById('catalog-count');
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const filter = chip.dataset.filter;
+          chips.forEach((c) => {
+            c.className = 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase hover:border-primary';
+          });
+          chip.className = 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase';
+
+          let visible = 0;
+          cards.forEach((card) => {
+            const show = filter === 'all' || card.dataset.category === filter;
+            card.hidden = !show;
+            if (show) visible++;
+          });
+          countEl.textContent = 'MOSTRANDO ' + visible + (visible === 1 ? ' ACTIVACIÓN' : ' ACTIVACIONES');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Orange Marketing — Plataforma SaaS de Activaciones 2D/3D",
+  "description": "Plataforma SaaS BTL para armar, cotizar y visualizar activaciones de eventos en 2D y 3D en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

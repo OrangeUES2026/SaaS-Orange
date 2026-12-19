@@ -1,0 +1,339 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Configurador 2D/3D Móvil — Orange Marketing</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a943532a428759f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF7A00',
+        'on-primary': '#140B00',
+        'primary-container': '#3A1C00',
+        'on-primary-container': '#FFB68B',
+        'secondary': '#E4E4E7',
+        'on-secondary': '#111113',
+        'secondary-container': '#27272C',
+        'on-secondary-container': '#F4F4F5',
+        'surface': '#111113',
+        'surface-dim': '#0B0B0D',
+        'surface-container-lowest': '#0D0D0F',
+        'surface-container-low': '#18181B',
+        'surface-container': '#1F1F23',
+        'surface-container-high': '#27272C',
+        'surface-container-highest': '#323238',
+        'on-surface': '#F4F4F5',
+        'on-surface-variant': '#A1A1AA',
+        'outline': '#52525B',
+        'outline-variant': '#2E2E34',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#1C1000',
+        'error': '#EF4444',
+        'on-error': '#1C1C1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'view-switch': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'view-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'view-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .drafting-grid {
+      background-image:
+        linear-gradient(to right, rgba(46, 46, 52, 0.7) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(46, 46, 52, 0.7) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .stage-3d-wrapper { perspective: 900px; }
+    .stage-plane { transform-style: preserve-3d; transition: transform 200ms cubic-bezier(0.2, 0, 0, 1); }
+    .stage-plane.is-3d { transform: rotateX(50deg) rotateZ(-34deg) scale(0.82); }
+    .module-extrusion { display: none; }
+    .stage-plane.is-3d .module-extrusion { display: block; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+
+  <!-- Two-Cell Mobile Hairline Top Bar -->
+  <header class="w-full border-b border-outline-variant bg-surface-container-lowest sticky top-0 z-30">
+    <div class="grid grid-cols-12 items-stretch min-h-14">
+      <a href="../landing-saas/LandingSaaS.html" class="col-span-7 flex items-center gap-gutter-sm px-gutter-md border-r border-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4irVo96WabQzBu-h4a01zo4EdthapgJ8s6-KmHYLQBMHL-HcCOcdfXoe-Om0QFaRrYqQDaWqSwahe5gSYh99XsL_OgU1QgngaGMKJjDYnhQx31DdTQI9EFhnX0mKaHDO7REMVaiNNXwCVDa8hcrfX2Wu6Avk7reK9osnYUk3rHbO4AwiB5ph9p6sFqbvyX2HvA1QkdZ4oRFluSSd3Xrj-Ldk1YyTEh4X8TYhxf3m2v4k3kivwy9m-37j3" alt="Orange Marketing" class="h-7 w-auto object-contain rounded-sm" data-stitch-original-src="a6161e591b05794b===../../uploads/logo-final-9fbf79.jpg">
+        <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">2D/3D</span>
+      </a>
+      <a href="../catalogo-activaciones-mobile/CatalogoActivacionesMobile.html" class="col-span-5 flex items-center justify-center gap-gutter-xs px-gutter-sm bg-surface-container-low font-label text-label-sm text-on-surface uppercase">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+        <span data-design-text-token="label-sm">Catálogo</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 flex flex-col gap-gutter-md p-gutter-md pb-28">
+    <!-- Project & Mode Header -->
+    <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+      <div>
+        <h1 class="font-headline text-headline-lg-mobile text-on-surface uppercase" data-design-text-token="headline-lg-mobile">Fest Bebidas 2026</h1>
+        <span id="m-view-badge" class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">PLANO 10×8M • MODO 2D</span>
+      </div>
+      <div class="flex items-center gap-gutter-xs">
+        <button id="m-btn-rotate" type="button" aria-label="Rotar módulo" class="w-9 h-9 inline-flex items-center justify-center bg-surface-container-high border border-outline-variant rounded text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">rotate_right</span>
+        </button>
+        <button id="m-btn-delete" type="button" aria-label="Quitar módulo" class="w-9 h-9 inline-flex items-center justify-center bg-surface-container-high border border-outline-variant rounded text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 2D/3D Drafting Stage -->
+    <section class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-md stage-3d-wrapper">
+      <div id="m-floorplan" class="stage-plane relative w-full aspect-[5/4] bg-surface border border-primary drafting-grid">
+        <div id="m-placed" class="relative w-full h-full"></div>
+      </div>
+
+      <!-- Floating Capsule Switcher -->
+      <div class="flex justify-center">
+        <div class="inline-flex items-center gap-gutter-xs p-gutter-xs bg-surface-container-high border border-outline rounded-full">
+          <button id="m-toggle-2d" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase">
+            <span data-design-text-token="label-sm">Plano 2D</span>
+          </button>
+          <button id="m-toggle-3d" type="button" class="px-gutter-md py-gutter-xs rounded-full text-on-surface font-label text-label-sm uppercase">
+            <span data-design-text-token="label-sm">Vista 3D</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizontal Module Strip -->
+    <section class="flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Toca para añadir</h2>
+        <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">DESLIZA →</span>
+      </div>
+      <div class="flex gap-gutter-sm overflow-x-auto pb-gutter-xs">
+        <button type="button" data-name="Tótem LED" data-code="MOD-04" data-price="620" class="m-add shrink-0 w-40 bg-surface-container border border-outline-variant rounded p-gutter-sm text-left flex flex-col gap-gutter-xs hover:border-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlkSTdUG8gX2_41r1-OYzFNeUGxgYDand1uHsVOEMkrC4MrWbELFMLH_aIpqrVGhJ4RmMxQ954-uizD_Ln8uNF7G5OoBI5H3Tta4ue9aDibzmzZOsUNYpzAqvhauIm-YkRMHzN1mMZ9yJkIeikUUoHdRZFikJ42VU4BBMgxdZuUNJ9uUN9fy8yBfOkRm2dfRJ2i8GJ_0x4MrxoDxZwG4xlqutuTf-5nAk0IQOoDCJRmFSgN1-GG8QL" alt="Tótem LED" class="w-full h-16 object-cover rounded-sm" data-stitch-original-src="c69dc8af818345a1===../../images/act_totem_led.jpg">
+          <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Tótem LED</span>
+          <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">$620 • + Añadir</span>
+        </button>
+        <button type="button" data-name="Zona Gamer" data-code="MOD-05" data-price="1580" class="m-add shrink-0 w-40 bg-surface-container border border-outline-variant rounded p-gutter-sm text-left flex flex-col gap-gutter-xs hover:border-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEolSNgeDkoX6j4T2rRZ2l8UpmI4sNkDAgzs9Pekr2i8ebbjy1WyPpYyW_3QFaLD3VuTcgVb3aSJiXk9dvBKi2luh7QU2wzK5y_l46PN1xEDQsofsHcVeh1zT_KHyOSzfkU6LnLKOhu2PFpXX4-tDvL5VwUBKBIvtROfs3WpwA84A-B-S12PbiIAThfEgls3G3lH2sPz2zcwGnbjnKT3S3b8hzmjDoQYvo3S2xU2yu3nwBx75AqCEsog" alt="Zona Gamer" class="w-full h-16 object-cover rounded-sm" data-stitch-original-src="13129470670f809e===../../images/act_zona_gamer.jpg">
+          <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Zona Gamer</span>
+          <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">$1,580 • + Añadir</span>
+        </button>
+        <button type="button" data-name="Photobooth 360°" data-code="MOD-02" data-price="980" class="m-add shrink-0 w-40 bg-surface-container border border-outline-variant rounded p-gutter-sm text-left flex flex-col gap-gutter-xs hover:border-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2RsAJljiryyA-Pe3ZUjJMKqS0FWQIUzN-7pcA7aMh4cBUl4b5Ky4MrGZ1JLuKAAybtxarNkhM2NG65CUyY2i7t9FV9vN1dLQ5UsbiAXbgRLN1JQadlF9O73FbDkQAwGq_SV9g2S7rjXQEiize7Wy4Y4PEj5Z0frMNdvLybOxBzNwaRoGSE2VANIIl6kegbNXius_uN_9DcMden6u5tX1YI0hxMB58Xi2g4MqnFnLiP_gm57rnYkPK9Dg0CoA" alt="Photobooth 360" class="w-full h-16 object-cover rounded-sm" data-stitch-original-src="246b10e4dd603bb1===../../images/act_photobooth_360.jpg">
+          <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Photobooth 360°</span>
+          <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">$980 • + Añadir</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Compact Itemized Quote -->
+    <section class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-xs">
+        <span class="font-label text-label-md text-on-surface uppercase" data-design-text-token="label-md">Desglose</span>
+        <div class="flex items-center gap-gutter-sm">
+          <div class="inline-flex border border-outline-variant rounded-sm overflow-hidden">
+            <button id="m-curr-usd" type="button" class="px-gutter-sm py-gutter-xs bg-primary text-on-primary font-label text-label-sm uppercase">USD</button>
+            <button id="m-curr-mxn" type="button" class="px-gutter-sm py-gutter-xs bg-surface-container text-on-surface-variant font-label text-label-sm uppercase">MXN</button>
+          </div>
+          <span id="m-count" class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">3 MÓDULOS</span>
+        </div>
+      </div>
+      <div id="m-quote-list" class="flex flex-col gap-gutter-xs"></div>
+    </section>
+  </main>
+
+  <!-- Sticky Bottom Quote Bar -->
+  <footer class="fixed bottom-0 inset-x-0 bg-surface-container-lowest border-t border-outline-variant px-gutter-md py-gutter-sm z-30 flex items-center justify-between gap-gutter-md">
+    <div>
+      <span class="font-label text-label-sm text-on-surface-variant uppercase block" data-design-text-token="label-sm">Total estimado</span>
+      <span id="m-total" class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$4,670 USD</span>
+    </div>
+    <a href="../flujo-aprobacion-cotizacion/FlujoAprobacionCotizacion.html" class="px-gutter-lg py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase">
+      <span data-design-text-token="label-md">Aprobar</span>
+    </a>
+  </footer>
+
+  <script>
+    (function () {
+      const stage = document.getElementById('m-floorplan');
+      const placedEl = document.getElementById('m-placed');
+      const listEl = document.getElementById('m-quote-list');
+      const totalEl = document.getElementById('m-total');
+      const countEl = document.getElementById('m-count');
+      const viewBadge = document.getElementById('m-view-badge');
+      const t2d = document.getElementById('m-toggle-2d');
+      const t3d = document.getElementById('m-toggle-3d');
+
+      let selectedId = 1;
+      let nextId = 4;
+      let currency = 'USD';
+      const rate = 18.5;
+      const cUsd = document.getElementById('m-curr-usd');
+      const cMxn = document.getElementById('m-curr-mxn');
+      let items = [
+        { id: 1, code: 'MOD-01', name: 'Stand Isla 6×4m', price: 2450, x: 8, y: 12, w: 42, h: 36, rot: 0 },
+        { id: 2, code: 'MOD-02', name: 'Photobooth 360°', price: 980, x: 58, y: 16, w: 28, h: 28, rot: 0 },
+        { id: 3, code: 'MOD-03', name: 'Barra Degustación', price: 740, x: 14, y: 62, w: 34, h: 18, rot: 0 }
+      ];
+
+      function fmt(val) {
+        const v = currency === 'MXN' ? Math.round(val * rate) : val;
+        return '$' + v.toLocaleString('en-US');
+      }
+
+      function render() {
+        placedEl.innerHTML = '';
+        listEl.innerHTML = '';
+        let sub = 0;
+        items.forEach((it) => {
+          sub += it.price;
+          const sel = it.id === selectedId;
+          const box = document.createElement('div');
+          box.className = 'absolute p-gutter-xs border flex flex-col justify-between cursor-pointer ' +
+            (sel ? 'bg-primary text-on-primary border-on-primary z-20' : 'bg-surface-container-high text-on-surface border-primary z-10');
+          box.style.left = it.x + '%';
+          box.style.top = it.y + '%';
+          box.style.width = (it.rot % 180 === 0 ? it.w : it.h) + '%';
+          box.style.height = (it.rot % 180 === 0 ? it.h : it.w) + '%';
+          box.innerHTML = `
+            <span class="font-label text-label-sm uppercase">${it.code}</span>
+            <span class="font-label text-label-sm tabular-nums">${fmt(it.price)}</span>
+            <div class="module-extrusion absolute inset-x-0 -bottom-3 h-3 bg-primary-container border-x border-b border-primary pointer-events-none" style="transform: rotateX(-90deg); transform-origin: top;"></div>
+          `;
+          box.addEventListener('click', () => { selectedId = it.id; render(); });
+          placedEl.appendChild(box);
+
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between py-gutter-xs border-b border-outline-variant last:border-b-0';
+          row.innerHTML = `
+            <span class="font-body text-body-sm text-on-surface">${it.name}</span>
+            <span class="font-label text-label-sm text-on-surface tabular-nums">${fmt(it.price)}</span>
+          `;
+          listEl.appendChild(row);
+        });
+        const total = sub + Math.round(sub * 0.12);
+        totalEl.textContent = fmt(total) + ' ' + currency;
+        countEl.textContent = items.length + (items.length === 1 ? ' MÓDULO' : ' MÓDULOS');
+      }
+
+      cUsd.addEventListener('click', () => {
+        currency = 'USD';
+        cUsd.className = 'px-gutter-sm py-gutter-xs bg-primary text-on-primary font-label text-label-sm uppercase';
+        cMxn.className = 'px-gutter-sm py-gutter-xs bg-surface-container text-on-surface-variant font-label text-label-sm uppercase';
+        render();
+      });
+
+      cMxn.addEventListener('click', () => {
+        currency = 'MXN';
+        cMxn.className = 'px-gutter-sm py-gutter-xs bg-primary text-on-primary font-label text-label-sm uppercase';
+        cUsd.className = 'px-gutter-sm py-gutter-xs bg-surface-container text-on-surface-variant font-label text-label-sm uppercase';
+        render();
+      });
+
+      document.querySelectorAll('.m-add').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          items.push({
+            id: nextId++,
+            code: btn.dataset.code,
+            name: btn.dataset.name,
+            price: parseInt(btn.dataset.price, 10),
+            x: 52, y: 56, w: 28, h: 22, rot: 0
+          });
+          selectedId = nextId - 1;
+          render();
+        });
+      });
+
+      document.getElementById('m-btn-rotate').addEventListener('click', () => {
+        const s = items.find(i => i.id === selectedId);
+        if (s) { s.rot = (s.rot + 90) % 360; render(); }
+      });
+
+      document.getElementById('m-btn-delete').addEventListener('click', () => {
+        items = items.filter(i => i.id !== selectedId);
+        selectedId = items.length ? items[0].id : null;
+        render();
+      });
+
+      t2d.addEventListener('click', () => {
+        stage.classList.remove('is-3d');
+        viewBadge.textContent = 'PLANO 10×8M • MODO 2D';
+        t2d.className = 'px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase';
+        t3d.className = 'px-gutter-md py-gutter-xs rounded-full text-on-surface font-label text-label-sm uppercase';
+      });
+
+      t3d.addEventListener('click', () => {
+        stage.classList.add('is-3d');
+        viewBadge.textContent = 'PLANO 10×8M • VISTA 3D';
+        t3d.className = 'px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase';
+        t2d.className = 'px-gutter-md py-gutter-xs rounded-full text-on-surface font-label text-label-sm uppercase';
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>

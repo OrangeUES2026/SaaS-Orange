@@ -1,0 +1,405 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle Técnico (Móvil) — Orange Marketing</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a943532a428759f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF7A00',
+        'on-primary': '#140B00',
+        'primary-container': '#3A1C00',
+        'on-primary-container': '#FFB68B',
+        'secondary': '#E4E4E7',
+        'on-secondary': '#111113',
+        'secondary-container': '#27272C',
+        'on-secondary-container': '#F4F4F5',
+        'surface': '#111113',
+        'surface-dim': '#0B0B0D',
+        'surface-container-lowest': '#0D0D0F',
+        'surface-container-low': '#18181B',
+        'surface-container': '#1F1F23',
+        'surface-container-high': '#27272C',
+        'surface-container-highest': '#323238',
+        'on-surface': '#F4F4F5',
+        'on-surface-variant': '#A1A1AA',
+        'outline': '#52525B',
+        'outline-variant': '#2E2E34',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#1C1000',
+        'error': '#EF4444',
+        'on-error': '#1C1C1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'view-switch': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'view-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'view-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .blueprint-grid {
+      background-image:
+        linear-gradient(to right, rgba(82, 82, 91, 0.25) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(82, 82, 91, 0.25) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .stage-3d-wrapper {
+      perspective: 700px;
+    }
+    .stage-plane {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+    .stage-plane.is-3d {
+      transform: rotateX(50deg) rotateZ(-28deg) scale(0.84);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+
+  <!-- Mobile App Bar -->
+  <header class="w-full border-b border-outline-variant bg-surface-container-lowest sticky top-0 z-30">
+    <div class="grid grid-cols-12 items-stretch min-h-14">
+      <a href="../landing-saas/LandingSaaS.html" class="col-span-7 flex items-center gap-gutter-sm px-gutter-md border-r border-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4irVo96WabQzBu-h4a01zo4EdthapgJ8s6-KmHYLQBMHL-HcCOcdfXoe-Om0QFaRrYqQDaWqSwahe5gSYh99XsL_OgU1QgngaGMKJjDYnhQx31DdTQI9EFhnX0mKaHDO7REMVaiNNXwCVDa8hcrfX2Wu6Avk7reK9osnYUk3rHbO4AwiB5ph9p6sFqbvyX2HvA1QkdZ4oRFluSSd3Xrj-Ldk1YyTEh4X8TYhxf3m2v4k3kivwy9m-37j3" alt="Orange Marketing" class="h-7 w-auto object-contain rounded-sm" data-stitch-original-src="a6161e591b05794b===../../uploads/logo-final-9fbf79.jpg">
+        <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">FICHA TÉCNICA</span>
+      </a>
+      <a href="../catalogo-activaciones-mobile/CatalogoActivacionesMobile.html" class="col-span-5 flex items-center justify-center gap-gutter-xs px-gutter-sm bg-primary text-on-primary font-label text-label-sm uppercase">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-sm">Catálogo</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 flex flex-col gap-gutter-md p-gutter-md">
+
+    <!-- Module Selector + Currency -->
+    <div class="flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-xs overflow-x-auto pb-gutter-xs">
+        <button type="button" data-mod="stand" class="m-mod-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase">Stand Isla</button>
+        <button type="button" data-mod="photo" class="m-mod-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase">Photo 360°</button>
+        <button type="button" data-mod="barra" class="m-mod-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase">Barra</button>
+        <button type="button" data-mod="totem" class="m-mod-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase">Tótem LED</button>
+        <button type="button" data-mod="gamer" class="m-mod-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase">Gamer</button>
+      </div>
+      <div class="inline-flex shrink-0 border border-outline-variant rounded-sm overflow-hidden">
+        <button id="m-curr-usd" type="button" class="px-gutter-sm py-gutter-xs bg-primary text-on-primary font-label text-label-sm uppercase">USD</button>
+        <button id="m-curr-mxn" type="button" class="px-gutter-sm py-gutter-xs bg-surface-container text-on-surface-variant font-label text-label-sm uppercase">MXN</button>
+      </div>
+    </div>
+
+    <!-- Compact 2D/3D/Foto Stage -->
+    <section class="bg-surface-container-low border border-outline-variant rounded p-gutter-sm flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-xs">
+        <span id="m-stage-badge" class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">VISOR 3D</span>
+        <div class="inline-flex items-center gap-gutter-xs bg-surface-container-high border border-outline rounded-full p-gutter-xs">
+          <button id="m-view-foto" type="button" class="px-gutter-sm py-gutter-xs rounded-full text-on-surface font-label text-label-sm uppercase">Foto</button>
+          <button id="m-view-2d" type="button" class="px-gutter-sm py-gutter-xs rounded-full text-on-surface font-label text-label-sm uppercase">2D</button>
+          <button id="m-view-3d" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase">3D</button>
+        </div>
+      </div>
+
+      <div id="m-photo-panel" hidden class="w-full h-56 rounded-sm overflow-hidden border border-outline-variant bg-surface-container-lowest">
+        <img id="m-photo" src="https://lh3.googleusercontent.com/aida/ALJJyrA_Z3bboHhjsYHdOLQc9wqXZPelqs1UZ0hOw7W_6mYOzEINJZP5BEg9tYF5kyiI3s-Q477aXN3H1xMb2LR-grBlyuIi6xACPreWk-86of9d0_EKK0C9OzYVhThm57yl_T3YCRuN2yFeGFNhJQldNb7txsIGqZZwrz82vp7rIblVm1kjT-9bD8XS8lDApo5eNUH6DOtukY_6qOOOfm6r4Gb723dw8YoMUPuy89DQqzMqP0eQ4MMukrry1g" alt="Stand Isla 6x4m" class="w-full h-56 object-cover" data-stitch-original-src="78961e5f87473705===../../images/act_stand_isla.jpg">
+      </div>
+
+      <div id="m-cad-panel" class="stage-3d-wrapper w-full h-56 bg-surface-container-lowest blueprint-grid border border-outline-variant rounded-sm flex items-center justify-center p-gutter-md relative overflow-hidden">
+        <div id="m-cad-plane" class="stage-plane is-3d w-52 h-36 bg-surface-container-high border-2 border-primary flex flex-col justify-between p-gutter-sm relative">
+          <div class="flex items-center justify-between">
+            <span id="m-cad-code" class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">MOD-01</span>
+            <span id="m-cad-power" class="px-gutter-xs bg-surface-container border border-outline-variant text-primary rounded-sm font-label text-label-sm uppercase" data-design-text-token="label-sm">220V</span>
+          </div>
+          <div>
+            <div id="m-cad-title" class="font-title text-title-md text-on-surface leading-tight" data-design-text-token="title-md">Stand Isla 6×4m</div>
+            <div id="m-cad-dims" class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">6.0m × 4.0m × 3.2m</div>
+          </div>
+          <div id="m-cad-extrusion" class="absolute inset-x-0 -bottom-4 h-4 bg-primary-container border-x border-b border-primary opacity-90 pointer-events-none" style="transform: rotateX(-90deg); transform-origin: top;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Title & Description -->
+    <section class="flex flex-col gap-gutter-xs">
+      <div class="flex items-center justify-between">
+        <span id="m-agency" class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">VÉRTICE BTL • .GLB</span>
+        <span class="px-gutter-sm py-gutter-xs bg-success text-on-success rounded-sm font-label text-label-sm uppercase" data-design-text-token="label-sm">Disponible</span>
+      </div>
+      <h1 id="m-title" class="font-headline text-headline-lg-mobile text-on-surface uppercase" data-design-text-token="headline-lg-mobile">Stand Isla 6×4m</h1>
+      <p id="m-desc" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+        Pabellón central abierto a 4 frentes con bodega oculta, barra frontal e iluminación LED integrada.
+      </p>
+    </section>
+
+    <!-- Technical Specs Table -->
+    <section class="flex flex-col gap-gutter-sm">
+      <h2 class="font-label text-label-md text-on-surface uppercase" data-design-text-token="label-md">Ficha técnica</h2>
+      <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-surface-container-lowest border border-outline-variant rounded">
+        <table class="w-full text-left border-collapse">
+          <tbody class="divide-y divide-outline-variant">
+            <tr>
+              <td class="px-gutter-md py-gutter-sm"><span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Medidas (L × A × H)</span></td>
+              <td class="px-gutter-md py-gutter-sm text-right"><span id="m-spec-medidas" class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">6.0m × 4.0m × 3.2m</span></td>
+            </tr>
+            <tr>
+              <td class="px-gutter-md py-gutter-sm"><span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Eléctrico</span></td>
+              <td class="px-gutter-md py-gutter-sm text-right"><span id="m-spec-electrico" class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">220V • 3.2 kW</span></td>
+            </tr>
+            <tr>
+              <td class="px-gutter-md py-gutter-sm"><span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Peso en piso</span></td>
+              <td class="px-gutter-md py-gutter-sm text-right"><span id="m-spec-peso" class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">480 kg</span></td>
+            </tr>
+            <tr>
+              <td class="px-gutter-md py-gutter-sm"><span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Montaje</span></td>
+              <td class="px-gutter-md py-gutter-sm text-right"><span id="m-spec-montaje" class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">6 hrs / 3 hrs desm.</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Bottom Action Bar -->
+  <footer class="sticky bottom-0 z-20 bg-surface-container-lowest border-t border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+    <div class="flex flex-col">
+      <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Tarifa base</span>
+      <span id="m-price" class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$2,450 USD</span>
+    </div>
+    <a href="../configurador-2d-3d-mobile/Configurador2D3DMobile.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm bg-primary text-on-primary rounded font-label text-label-md uppercase">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_box</span>
+      <span data-design-text-token="label-md">Añadir al plano</span>
+    </a>
+  </footer>
+
+  <script data-stitch-original-script="78961e5f87473705===../../images/act_stand_isla.jpg|||246b10e4dd603bb1===../../images/act_photobooth_360.jpg|||41cdca4ad133e335===../../images/act_barra_degustacion.jpg|||c69dc8af818345a1===../../images/act_totem_led.jpg|||13129470670f809e===../../images/act_zona_gamer.jpg">
+    (function () {
+      const MODULES = {
+        stand: {
+          code: 'MOD-01',
+          agency: 'VÉRTICE BTL • .GLB',
+          title: 'Stand Isla 6×4m',
+          desc: 'Pabellón central abierto a 4 frentes con bodega oculta, barra frontal e iluminación LED integrada.',
+          price: 2450,
+          photo: 'https://lh3.googleusercontent.com/aida/ALJJyrA_Z3bboHhjsYHdOLQc9wqXZPelqs1UZ0hOw7W_6mYOzEINJZP5BEg9tYF5kyiI3s-Q477aXN3H1xMb2LR-grBlyuIi6xACPreWk-86of9d0_EKK0C9OzYVhThm57yl_T3YCRuN2yFeGFNhJQldNb7txsIGqZZwrz82vp7rIblVm1kjT-9bD8XS8lDApo5eNUH6DOtukY_6qOOOfm6r4Gb723dw8YoMUPuy89DQqzMqP0eQ4MMukrry1g',
+          medidas: '6.0m × 4.0m × 3.2m',
+          electrico: '220V • 3.2 kW',
+          powerTag: '220V',
+          peso: '480 kg',
+          montaje: '6 hrs / 3 hrs desm.'
+        },
+        photo: {
+          code: 'MOD-02',
+          agency: 'NARANJA LAB • .GLB',
+          title: 'Photobooth 360°',
+          desc: 'Plataforma giratoria motorizada con brazo orbital de cámara lenta, aro LED RGB y tótem de descarga QR.',
+          price: 980,
+          photo: 'https://lh3.googleusercontent.com/aida/ALJJyrA2RsAJljiryyA-Pe3ZUjJMKqS0FWQIUzN-7pcA7aMh4cBUl4b5Ky4MrGZ1JLuKAAybtxarNkhM2NG65CUyY2i7t9FV9vN1dLQ5UsbiAXbgRLN1JQadlF9O73FbDkQAwGq_SV9g2S7rjXQEiize7Wy4Y4PEj5Z0frMNdvLybOxBzNwaRoGSE2VANIIl6kegbNXius_uN_9DcMden6u5tX1YI0hxMB58Xi2g4MqnFnLiP_gm57rnYkPK9Dg0CoA',
+          medidas: '3.0m × 3.0m × 2.5m',
+          electrico: '110V • 1.2 kW',
+          powerTag: '110V',
+          peso: '145 kg',
+          montaje: '2 hrs / 1 hr desm.'
+        },
+        barra: {
+          code: 'MOD-03',
+          agency: 'PULSO RETAIL • .GLB',
+          title: 'Barra de Degustación',
+          desc: 'Módulo de servicio para mixología o sampling con tarja portátil, enfriador y frente retroiluminado.',
+          price: 740,
+          photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAiRCepLAVxQX6cpHincXj6wB0E7Vw-VbOIOhse1b2CvWweuEGp9uiLz7RiIaUDXI-tccBRtuwkqZ9cZ9NgQUoTJ-WdfDeU8zJwpLrKoSFf-vJbvB4AvO2vOyZ00l8jYBH5uleNoHlIF-Kn8wFD_Z2XBgXnYUws6mnktVlWAWD6l26y4GlnXYSwZm-ZUuhzq2Pdnvy-HIrMSrxn2g71eZ8WvnpLoZte0TOnFaAI9ANAFw9WINr-1ywnHAiKT9FjkQ',
+          medidas: '3.5m × 1.2m × 2.4m',
+          electrico: '110V • 1.8 kW',
+          powerTag: '110V',
+          peso: '160 kg',
+          montaje: '2.5 hrs / 1 hr desm.'
+        },
+        totem: {
+          code: 'MOD-04',
+          agency: 'VÉRTICE BTL • .GLB',
+          title: 'Tótem LED Interactivo',
+          desc: 'Columna vertical de alta luminosidad con pantalla táctil capacitiva de 55 pulgadas para registro y mapas.',
+          price: 620,
+          photo: 'https://lh3.googleusercontent.com/aida/ALJJyrBlkSTdUG8gX2_41r1-OYzFNeUGxgYDand1uHsVOEMkrC4MrWbELFMLH_aIpqrVGhJ4RmMxQ954-uizD_Ln8uNF7G5OoBI5H3Tta4ue9aDibzmzZOsUNYpzAqvhauIm-YkRMHzN1mMZ9yJkIeikUUoHdRZFikJ42VU4BBMgxdZuUNJ9uUN9fy8yBfOkRm2dfRJ2i8GJ_0x4MrxoDxZwG4xlqutuTf-5nAk0IQOoDCJRmFSgN1-GG8QL',
+          medidas: '1.0m × 0.8m × 2.6m',
+          electrico: '110V • 0.8 kW',
+          powerTag: '110V',
+          peso: '95 kg',
+          montaje: '1 hr / 0.5 hrs desm.'
+        },
+        gamer: {
+          code: 'MOD-05',
+          agency: 'NARANJA LAB • .GLB',
+          title: 'Zona Gamer Neon',
+          desc: 'Arena competitiva con 4 estaciones PC/Consola, sillas ergonómicas, pantallas de 43" y arco superior LED.',
+          price: 1580,
+          photo: 'https://lh3.googleusercontent.com/aida/ALJJyrDEolSNgeDkoX6j4T2rRZ2l8UpmI4sNkDAgzs9Pekr2i8ebbjy1WyPpYyW_3QFaLD3VuTcgVb3aSJiXk9dvBKi2luh7QU2wzK5y_l46PN1xEDQsofsHcVeh1zT_KHyOSzfkU6LnLKOhu2PFpXX4-tDvL5VwUBKBIvtROfs3WpwA84A-B-S12PbiIAThfEgls3G3lH2sPz2zcwGnbjnKT3S3b8hzmjDoQYvo3S2xU2yu3nwBx75AqCEsog',
+          medidas: '4.0m × 3.0m × 2.8m',
+          electrico: '220V • 3.5 kW',
+          powerTag: '220V',
+          peso: '340 kg',
+          montaje: '4 hrs / 2 hrs desm.'
+        }
+      };
+
+      let activeKey = 'stand';
+      let currency = 'USD';
+      const MXN_RATE = 18.5;
+
+      const cadPlane = document.getElementById('m-cad-plane');
+      const cadExtrusion = document.getElementById('m-cad-extrusion');
+      const cadPanel = document.getElementById('m-cad-panel');
+      const photoPanel = document.getElementById('m-photo-panel');
+      const stageBadge = document.getElementById('m-stage-badge');
+      const btnFoto = document.getElementById('m-view-foto');
+      const btn2d = document.getElementById('m-view-2d');
+      const btn3d = document.getElementById('m-view-3d');
+      const currUsd = document.getElementById('m-curr-usd');
+      const currMxn = document.getElementById('m-curr-mxn');
+
+      function formatPrice(usd) {
+        const v = currency === 'MXN' ? Math.round(usd * MXN_RATE) : usd;
+        return '$' + v.toLocaleString('en-US') + ' ' + currency;
+      }
+
+      function renderModule() {
+        const m = MODULES[activeKey];
+        document.getElementById('m-agency').textContent = m.agency;
+        document.getElementById('m-title').textContent = m.title;
+        document.getElementById('m-desc').textContent = m.desc;
+        document.getElementById('m-price').textContent = formatPrice(m.price);
+        document.getElementById('m-photo').src = m.photo;
+        document.getElementById('m-photo').alt = m.title;
+        document.getElementById('m-cad-code').textContent = m.code;
+        document.getElementById('m-cad-power').textContent = m.powerTag;
+        document.getElementById('m-cad-title').textContent = m.title;
+        document.getElementById('m-cad-dims').textContent = m.medidas;
+        document.getElementById('m-spec-medidas').textContent = m.medidas;
+        document.getElementById('m-spec-electrico').textContent = m.electrico;
+        document.getElementById('m-spec-peso').textContent = m.peso;
+        document.getElementById('m-spec-montaje').textContent = m.montaje;
+      }
+
+      document.querySelectorAll('.m-mod-tab').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeKey = btn.dataset.mod;
+          document.querySelectorAll('.m-mod-tab').forEach((b) => {
+            const on = b === btn;
+            b.className = on
+              ? 'm-mod-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase'
+              : 'm-mod-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase';
+          });
+          renderModule();
+        });
+      });
+
+      function setView(mode) {
+        const activeCls = 'px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase';
+        const idleCls = 'px-gutter-sm py-gutter-xs rounded-full text-on-surface font-label text-label-sm uppercase';
+        btnFoto.className = mode === 'foto' ? activeCls : idleCls;
+        btn2d.className = mode === '2d' ? activeCls : idleCls;
+        btn3d.className = mode === '3d' ? activeCls : idleCls;
+
+        if (mode === 'foto') {
+          photoPanel.hidden = false;
+          cadPanel.hidden = true;
+          stageBadge.textContent = 'FOTO';
+        } else if (mode === '2d') {
+          photoPanel.hidden = true;
+          cadPanel.hidden = false;
+          cadPlane.classList.remove('is-3d');
+          cadExtrusion.hidden = true;
+          stageBadge.textContent = 'VISOR 2D';
+        } else {
+          photoPanel.hidden = true;
+          cadPanel.hidden = false;
+          cadPlane.classList.add('is-3d');
+          cadExtrusion.hidden = false;
+          stageBadge.textContent = 'VISOR 3D';
+        }
+      }
+
+      btnFoto.addEventListener('click', () => setView('foto'));
+      btn2d.addEventListener('click', () => setView('2d'));
+      btn3d.addEventListener('click', () => setView('3d'));
+
+      function setCurrency(next) {
+        currency = next;
+        currUsd.className = next === 'USD'
+          ? 'px-gutter-sm py-gutter-xs bg-primary text-on-primary font-label text-label-sm uppercase'
+          : 'px-gutter-sm py-gutter-xs bg-surface-container text-on-surface-variant font-label text-label-sm uppercase';
+        currMxn.className = next === 'MXN'
+          ? 'px-gutter-sm py-gutter-xs bg-primary text-on-primary font-label text-label-sm uppercase'
+          : 'px-gutter-sm py-gutter-xs bg-surface-container text-on-surface-variant font-label text-label-sm uppercase';
+        renderModule();
+      }
+
+      currUsd.addEventListener('click', () => setCurrency('USD'));
+      currMxn.addEventListener('click', () => setCurrency('MXN'));
+
+      renderModule();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprobación y Exportación de Cotización — Orange Marketing</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a943532a428759f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF7A00',
+        'on-primary': '#140B00',
+        'primary-container': '#3A1C00',
+        'on-primary-container': '#FFB68B',
+        'secondary': '#E4E4E7',
+        'on-secondary': '#111113',
+        'secondary-container': '#27272C',
+        'on-secondary-container': '#F4F4F5',
+        'surface': '#111113',
+        'surface-dim': '#0B0B0D',
+        'surface-container-lowest': '#0D0D0F',
+        'surface-container-low': '#18181B',
+        'surface-container': '#1F1F23',
+        'surface-container-high': '#27272C',
+        'surface-container-highest': '#323238',
+        'on-surface': '#F4F4F5',
+        'on-surface-variant': '#A1A1AA',
+        'outline': '#52525B',
+        'outline-variant': '#2E2E34',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#1C1000',
+        'error': '#EF4444',
+        'on-error': '#1C1C1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'view-switch': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'view-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'view-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+
+  <!-- Multi-Cell Hairline Top Bar (Shell compartido) -->
+  <header class="w-full border-b border-outline-variant bg-surface-container-lowest sticky top-0 z-30">
+    <div class="grid grid-cols-12 items-stretch min-h-16">
+      <a href="../landing-saas/LandingSaaS.html" class="col-span-3 flex items-center gap-gutter-md px-gutter-lg border-r border-outline-variant hover:bg-surface-container-low transition-colors duration-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4irVo96WabQzBu-h4a01zo4EdthapgJ8s6-KmHYLQBMHL-HcCOcdfXoe-Om0QFaRrYqQDaWqSwahe5gSYh99XsL_OgU1QgngaGMKJjDYnhQx31DdTQI9EFhnX0mKaHDO7REMVaiNNXwCVDa8hcrfX2Wu6Avk7reK9osnYUk3rHbO4AwiB5ph9p6sFqbvyX2HvA1QkdZ4oRFluSSd3Xrj-Ldk1YyTEh4X8TYhxf3m2v4k3kivwy9m-37j3" alt="Orange Marketing" class="h-9 w-auto object-contain rounded-sm" data-stitch-original-src="a6161e591b05794b===../../uploads/logo-final-9fbf79.jpg">
+        <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider hidden xl:inline" data-design-text-token="label-sm">STUDIO 2D/3D</span>
+      </a>
+      <nav aria-label="Navegación principal" class="col-span-6 grid grid-cols-3 items-stretch">
+        <a href="../catalogo-activaciones/CatalogoActivaciones.html" class="flex items-center justify-center gap-gutter-sm px-gutter-md border-r border-outline-variant font-label text-label-md text-on-surface-variant uppercase hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-md">Catálogo</span>
+        </a>
+        <a href="../configurador-2d-3d/Configurador2D3D.html" class="flex items-center justify-center gap-gutter-sm px-gutter-md border-r border-outline-variant font-label text-label-md text-on-surface-variant uppercase hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+          <span data-design-text-token="label-md">Configurador 2D/3D</span>
+        </a>
+        <a href="../panel-agencia/PanelAgencia.html" class="flex items-center justify-center gap-gutter-sm px-gutter-md border-r border-outline-variant font-label text-label-md text-on-surface-variant uppercase hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload_file</span>
+          <span data-design-text-token="label-md">Panel Agencia</span>
+        </a>
+      </nav>
+      <div class="col-span-3 flex items-center justify-between px-gutter-lg gap-gutter-sm">
+        <div class="flex flex-col">
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Folio</span>
+          <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">COT-2026-084</span>
+        </div>
+        <span id="status-pill" class="px-gutter-sm py-gutter-xs bg-warning text-on-warning rounded-sm font-label text-label-sm uppercase" data-design-text-token="label-sm">En revisión</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+    <!-- 4-Stage Approval Timeline -->
+    <section class="border border-outline-variant bg-surface-container-low rounded p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div>
+          <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">FLUJO CLIENTE ↔ AGENCIA</span>
+          <h1 class="font-headline text-headline-lg text-on-surface uppercase" data-design-text-token="headline-lg">Fest Bebidas 2026 — Revisión y aprobación</h1>
+        </div>
+        <span class="font-label text-label-md text-on-surface-variant tabular-nums" data-design-text-token="label-md">Evento: 14 Nov 2026 • Foro Sol</span>
+      </div>
+
+      <div class="grid grid-cols-4 border border-outline-variant bg-surface-container-lowest divide-x divide-outline-variant">
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">01 • COMPLETADO</span>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Armado en plano 2D/3D</span>
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">02 • COMPLETADO</span>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Cotización enviada</span>
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs bg-primary-container">
+          <span class="font-label text-label-sm text-on-primary-container uppercase" data-design-text-token="label-sm">03 • PASO ACTUAL</span>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Validación técnica agencia</span>
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">04 • PENDIENTE</span>
+          <span class="font-title text-title-md text-on-surface-variant" data-design-text-token="title-md">Orden de producción</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main 2-Column Split: Quote & 3D Snapshot (8 cols) + Approval Actions (4 cols) -->
+    <div class="grid grid-cols-12 gap-gutter-xl items-start">
+
+      <section class="col-span-12 lg:col-span-8 flex flex-col gap-gutter-lg">
+        <!-- Snapshot Preview -->
+        <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Captura aprobada 2D / 3D</h2>
+            <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">10.0M × 8.0M • 3 MÓDULOS</span>
+          </div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCK-JN6XjPds21HOlKTjnzSpKBWq4IeTV_b8yuxbegf3DaP8biaM14RER5BBm74WpjjjrH9rS-xuX3UWGN4RH-1OCs7TyBkNp-GpC3_Kmzo7-P9KBjGLH49ONjpf5sOC0zdREweo4ilipxu6627AItWQDSsnk8xpleqM7PUYToGzBDrCXtNUiBpqKf1JXmp0MybX0Vq15D89LYj6B19T2FX9usxxYAeBrxy_FHaVNoDTa46i9azk-j_VmlcfDc" alt="Previsualización 3D de la activación" class="w-full h-64 object-cover rounded-sm border border-outline-variant" data-stitch-original-src="4ab87520177161d6===../../images/hero_activacion_3d.jpg">
+        </div>
+
+        <!-- Itemized Breakdown Table -->
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-surface-container-lowest border border-outline-variant rounded">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-container border-b border-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-gutter-sm"><span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Módulo</span></th>
+                <th scope="col" class="px-gutter-md py-gutter-sm"><span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Agencia</span></th>
+                <th scope="col" class="px-gutter-md py-gutter-sm"><span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Medidas</span></th>
+                <th scope="col" class="px-gutter-md py-gutter-sm text-right"><span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Subtotal</span></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant">
+              <tr>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Stand Isla 6×4m</span></td>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Vértice BTL</span></td>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">6.0m × 4.0m</span></td>
+                <td class="px-gutter-md py-gutter-md text-right"><span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tabular-nums">$2,450 USD</span></td>
+              </tr>
+              <tr>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Photobooth 360°</span></td>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Naranja Lab</span></td>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">3.0m × 3.0m</span></td>
+                <td class="px-gutter-md py-gutter-md text-right"><span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tabular-nums">$980 USD</span></td>
+              </tr>
+              <tr>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Barra de Degustación</span></td>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Pulso Retail</span></td>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">3.5m × 1.2m</span></td>
+                <td class="px-gutter-md py-gutter-md text-right"><span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tabular-nums">$740 USD</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Right: Summary, Notes & Approval CTA -->
+      <aside class="col-span-12 lg:col-span-4 bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="border-b border-outline-variant pb-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">RESUMEN FINANCIERO</span>
+            <div class="inline-flex border border-outline-variant rounded-sm overflow-hidden">
+              <button id="f-curr-usd" type="button" class="px-gutter-sm py-gutter-xs bg-primary text-on-primary font-label text-label-sm uppercase">USD</button>
+              <button id="f-curr-mxn" type="button" class="px-gutter-sm py-gutter-xs bg-surface-container text-on-surface-variant font-label text-label-sm uppercase">MXN</button>
+            </div>
+          </div>
+          <div class="flex justify-between pt-gutter-sm">
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Módulos</span>
+            <span id="f-sub" class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">$4,170 USD</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Montaje y logística (12%)</span>
+            <span id="f-log" class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">$500 USD</span>
+          </div>
+          <div class="flex justify-between items-baseline border-t border-outline-variant pt-gutter-sm mt-gutter-xs">
+            <span class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Total final</span>
+            <span id="f-tot" class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">$4,670</span>
+          </div>
+        </div>
+
+        <!-- Client-Agency Notes -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-on-surface uppercase" data-design-text-token="label-md">Notas de producción</span>
+          <div class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Vértice BTL • Hace 12 min</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Validamos acomodo de Stand Isla y toma eléctrica de 220V en zona norte.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <button id="btn-approve" type="button" class="w-full py-gutter-sm px-gutter-lg bg-primary text-on-primary rounded font-label text-label-lg uppercase hover:opacity-90 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Aprobar y confirmar montaje</span>
+          </button>
+          <a href="../configurador-2d-3d/Configurador2D3D.html" class="w-full text-center py-gutter-sm px-gutter-lg bg-surface-container-high text-on-surface border border-outline rounded font-label text-label-lg uppercase hover:border-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Volver al plano 2D/3D</span>
+          </a>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('btn-approve');
+      const pill = document.getElementById('status-pill');
+      const cUsd = document.getElementById('f-curr-usd');
+      const cMxn = document.getElementById('f-curr-mxn');
+      const subEl = document.getElementById('f-sub');
+      const logEl = document.getElementById('f-log');
+      const totEl = document.getElementById('f-tot');
+      const rate = 18.5;
+
+      function setCurr(curr) {
+        const mult = curr === 'MXN' ? rate : 1;
+        subEl.textContent = '$' + Math.round(4170 * mult).toLocaleString('en-US') + ' ' + curr;
+        logEl.textContent = '$' + Math.round(500 * mult).toLocaleString('en-US') + ' ' + curr;
+        totEl.textContent = '$' + Math.round(4670 * mult).toLocaleString('en-US');
+        if (curr === 'USD') {
+          cUsd.className = 'px-gutter-sm py-gutter-xs bg-primary text-on-primary font-label text-label-sm uppercase';
+          cMxn.className = 'px-gutter-sm py-gutter-xs bg-surface-container text-on-surface-variant font-label text-label-sm uppercase';
+        } else {
+          cMxn.className = 'px-gutter-sm py-gutter-xs bg-primary text-on-primary font-label text-label-sm uppercase';
+          cUsd.className = 'px-gutter-sm py-gutter-xs bg-surface-container text-on-surface-variant font-label text-label-sm uppercase';
+        }
+      }
+
+      cUsd.addEventListener('click', () => setCurr('USD'));
+      cMxn.addEventListener('click', () => setCurr('MXN'));
+
+      btn.addEventListener('click', () => {
+        pill.textContent = 'Aprobado';
+        pill.className = 'px-gutter-sm py-gutter-xs bg-success text-on-success rounded-sm font-label text-label-sm uppercase';
+        btn.querySelector('span').textContent = 'Orden confirmada';
+        btn.disabled = true;
+        btn.classList.add('opacity-60', 'cursor-not-allowed');
+      });
+    })();
+  </script>
+
+
+</body></html>
